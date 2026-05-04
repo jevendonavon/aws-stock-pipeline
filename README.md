@@ -11,6 +11,7 @@ running in the cloud.
 
 ## Architecture
 
+```
 PostgreSQL (local)
 ↓
 CSV export
@@ -24,7 +25,7 @@ AWS Glue ETL job         → renames columns, outputs Parquet
 S3 processed/            → clean Parquet files land here
 ↓
 AWS Athena               → SQL queries directly on S3
-
+```
 
 ## AWS Services used
 
